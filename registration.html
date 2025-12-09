@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admission Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        
+      *{margin:0;padding:0;box-sizing:borderbox;}
+    h1 {background-color:black;color:white;text-align:center;margin-top:20px;}
+        h2{text-align:center;padding-top:10px;}
+    span {text-align:center;}
+    form {background-color:lightblue;padding-left:10px;padding-top:20px;margin:20px;}
+    fieldset{background-color:lightblue;border-style:Solid; padding:20px;padding-left:10px;display:box; margin:20px;height:300px;line-height:20px;letter-spacing:;}
+     #image {display:flex;justify-content:center;}
+     form b{background-color:lightred;padding:px 10px;border-radius:10px;margin:10px;}
+     footer {padding-left:15px;}
+     footer p {text-align:center;}
+         </style>
+</head>
+<body>
+    <header>
+               
+     <div id="image"><img src="gym.jpg" alt="Gymlogo" height="130" width="130"/></div>
+    <div class="admission-form">
+        <h1><b>Muscle Gym<br/></h1>
+        <h2>Registration</h2><br/>
+        </header>
+        
+        <main>
+        
+           <legend><b>Membership Details</b></legend>
+        <form>
+           <b> Name:</b> <input type="text"placeholder="Name"/>
+            <input type="text"placeholder="Last Name"/><br/>
+            <br/>
+           <b>Phone Number:</b><input type="tel"/><br/>
+            <br/>
+           <b> Email:</b><input type="email"/><br/>
+            <br/>
+          <b>  Age:</b><input type="number"/><br/>
+            <br/>
+           <b> Date:</b><input type="date"/><br/>
+            <br/>
+          <b>  Gender:</b>
+            <input type="radio"name="gender"value="male"/>Male
+            <input type="radio"name="gender"value="female"/>Female
+            <br/><br/>
+           <b>Address:</b><textarea cols="30"rows="5"></textarea><br/>
+            <br/>
+        </form>
+    </div>
+    
+    
+    
+    <br/><br/>
+   <legend><b>Trainning Package </b></legend>
+    <fieldset>
+       <b>Joining Date:</b><input type="date"><br/>
+       <br/><br/>
+       <b> Membership Type:</b>
+        <input type="radio"name="membership"value="Basic"/>Basic Gym
+         <input type="radio"name="membership"value="Gold"/>Gym(Gym+Cardio)
+          <input type="radio"name="membership"value="Premium"/>Premium(Gym+Cardio+Crossfit)<br/>
+          <br/><br/>
+       <b>   Duration:</b>
+          <select>
+              <option value="1">1 Month</option>
+              <option value="3">3 Months</option>
+              <option value="6">6 Months</option>
+              <option value="12">1 Year</option></select><br/>
+              <br/><br/>
+            <b>  Are you interested in any of the following?</b><br/> <br/>
+               <input type="checkbox"name="add-on"value="Yoga"/>Yoga
+                <input type="checkbox"name="add-on"value="free- pt"/> Free PT Trail
+                 <input type="checkbox"name="add-on"value="zumba"/> Zumba
+                  <input type="checkbox"name="add-on"value="piloxing"/>Piloxing
+                   <input type="checkbox"name="add-on"value="diet"/>Diet
+          </fieldset><br/>
+          
+          
+          </main>
+          
+          
+          <footer>
+              
+              
+              
+          <button type="Submit">Submit</button>
+          
+          <button type="Reset">Reset</button>
+          
+          </form><br/><br/>
+          
+          <a href="index.html">Back</a><br/>
+          <br/>
+          <p><span>Thank You For Your Patronage.</span></p>
+          
+          </footer>
+          
+          
+        </body>
+        </html>
